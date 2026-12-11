@@ -1,5 +1,5 @@
 /* Independent PDSoft Tafsir offline cache. Never touches Tehran Metro caches. */
-const VERSION = 'pdsoft-tafsir-release-20261211-01';
+const VERSION = 'pdsoft-tafsir-release-20261211-02';
 const SCOPE = new URL(self.registration.scope);
 const CACHE_NAME = VERSION + ':' + SCOPE.pathname;
 const URLS = ['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./favicon-64.png'];
